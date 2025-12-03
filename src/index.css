@@ -1,3 +1,4 @@
+/* Global styles */
 * {
   font-family: 'Inter', sans-serif;
   margin: 0;
@@ -6,6 +7,7 @@
   color: #202124;
 }
 
+/* Retro font for key elements */
 h1,
 h2,
 h3,
@@ -14,6 +16,7 @@ button {
   font-family: 'Press Start 2P', system-ui;
 }
 
+/* App container */
 #root {
   min-height: 100vh;
   display: flex;
@@ -23,11 +26,13 @@ button {
   gap: 14px;
 }
 
+/* Header layout */
 header {
   display: flex;
   align-items: stretch;
 }
 
+/* Shared layout constraints */
 header,
 .main {
   max-width: 800px;
@@ -36,6 +41,7 @@ header,
   gap: 14px;
 }
 
+/* Input field styling */
 header input {
   flex: 1;
   border-radius: 14px;
@@ -43,6 +49,7 @@ header input {
   width: 100%;
 }
 
+/* Header button styling */
 header button {
   border-radius: 14px;
   background: transparent;
@@ -50,10 +57,12 @@ header button {
   cursor: pointer;
 }
 
+/* Button hover effect */
 header button:hover {
   opacity: 0.7;
 }
 
+/* Shared input + button appearance */
 header button,
 header input {
   padding: 14px 18px;
@@ -62,16 +71,19 @@ header input {
   background: white;
 }
 
+/* Paragraph text size */
 p {
   font-size: 0.9em;
 }
 
+/* Main container layout */
 .main {
   display: flex;
   flex-direction: column;
   gap: 14px;
 }
 
+/* Todo item card */
 .todoItem {
   display: flex;
   align-items: center;
@@ -81,16 +93,19 @@ p {
   background: white;
 }
 
+/* Todo text expands to fill space */
 .todoItem p {
   flex: 1;
 }
 
+/* Edit/Delete actions */
 .actionsContainer {
   display: flex;
   align-items: center;
   gap: 14px;
 }
 
+/* Action buttons */
 .actionsContainer button {
   transition-duration: 200ms;
   border: none;
@@ -98,12 +113,12 @@ p {
   cursor: pointer;
 }
 
+/* Action button hover */
 .actionsContainer button:hover {
   opacity: 0.7;
 }
 
-
-
+/* Larger text on wider screens */
 @media (min-width: 640px) {
 
   header button,

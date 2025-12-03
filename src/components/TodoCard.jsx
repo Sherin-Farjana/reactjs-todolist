@@ -1,19 +1,24 @@
 import React from 'react'
 
 export default function TodoCard(props) {
+    // Destructure props for cleaner access
     const { children, handleDeleteTodo, index, handleEditTodo } = props
+
     return (
-        <li className='todoItem' >
+        // Single todo item container
+        <li className='todoItem'>
+            {/* Render todo text */}
             {children}
+
+            {/* Action buttons: edit + delete */}
             <div className='actionsContainer'>
-                <button onClick={() => {
-                    handleEditTodo(index)
-                }}>
+                {/* Edit todo */}
+                <button onClick={() => handleEditTodo(index)}>
                     <i className="fa-solid fa-pen-to-square"></i>
                 </button>
-                <button onClick={() => {
-                    handleDeleteTodo(index)
-                }}>
+
+                {/* Delete todo */}
+                <button onClick={() => handleDeleteTodo(index)}>
                     <i className="fa-regular fa-trash-can"></i>
                 </button>
             </div>

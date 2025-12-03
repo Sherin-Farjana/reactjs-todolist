@@ -1,16 +1,74 @@
-# React + Vite
+# Todo App – Your Personal Task Management Solution
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, interactive **to-do web app** built using **React**, designed to help users efficiently manage their tasks with a clean, responsive interface.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Live Demo
 
-## React Compiler
+**https://sherin-reactjs-todo-app.netlify.app/**
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## Project Overview
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+**Todo App** is a **single-page task management application** that emphasizes simplicity, usability, and productivity.
+
+It includes:
+
+- **Add, Edit, and delete tasks** dynamically
+- Persistent storage using **localStorage**
+- Responsive design for desktops and mobile devices
+- Clean UI with **icons** and hover effects
+
+---
+
+## Features
+
+- Fully responsive design
+- Modern UI with **Font Awesome icons**
+- Dynamic task management with **React state**
+- Persistent task storage in **localStorage**
+- Smooth hover effects and task editing functionality
+
+---
+
+## Tech Stack
+
+| Technology                               | Purpose                       |
+| ---------------------------------------- | ----------------------------- |
+| **React**                                | Component-based UI            |
+| **CSS3**                                 | Styling and responsive layout |
+| **JavaScript**                           | Dynamic functionality         |
+| **Font Awesome**                         | Icons for tasks and actions   |
+| **Google Fonts (Inter, Press Start 2P)** | Typography                    |
+
+---
+
+## Project Structure
+
+```
+REACTJS-TODOLIST/
+│
+├── index.html      # Main HTML file
+├── src/
+│   ├── main.jsx    # React entry point
+│   ├── App.jsx     # Main React component
+│   ├── components/ # Component folder
+│   │   ├── TodoInput.jsx
+│   │   ├── TodoList.jsx
+│   │   └── TodoCard.jsx
+│   └── index.css   # Global styles
+└── README.md       # Project documentation
+```
+
+---
+
+## Author
+
+**Sherin Farjana**  
+💼 Front End Developer | Specializing in C, C++, OpenGL, and Web Technologies  
+🔗 [LinkedIn](https://www.linkedin.com/in/sherin-farjana)  
+🔗 [GitHub](https://github.com/Sherin-Farjana)
+
+---
